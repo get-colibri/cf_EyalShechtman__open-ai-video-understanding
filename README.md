@@ -1,4 +1,4 @@
-# OpenAI Video Understanding
+OpenAI Video Understanding
 
 AI-powered video analysis platform with upload, search, and analysis capabilities for intelligent video understanding.
 
